@@ -44,6 +44,6 @@ book-my-show-clone/
 ├── server.js             # The Node.js backend server (MUST be outside src)
 └── tailwind.config.js
 
- ## 🚀 Installation & Setup
- 
+
+
 
