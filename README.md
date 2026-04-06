@@ -1,70 +1,49 @@
-# Getting Started with Create React App
+# BookMyShow Clone 🍿🎟️
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack movie ticket booking web application built with React and Node.js. This project replicates the core functionality of BookMyShow, allowing users to browse movies, select seating tiers, and complete mock transactions using the Razorpay payment gateway.
 
-## Available Scripts
+## ✨ Features
 
-In the project directory, you can run:
+* **Movie Browsing:** Fetch and display movies (Top Rated, Now Playing) using the TMDB API.
+* **Interactive UI:** Clean, responsive design built with Tailwind CSS v3.
+* **Dynamic Booking Modal:** Users can select different ticket tiers (Classic, Prime, Recliner) with dynamic pricing.
+* **Payment Integration:** Fully functional test-mode payment flow using Razorpay.
+* **Full-Stack Architecture:** Independent React frontend communicating with a dedicated Node.js/Express backend.
 
-### `npm start`
+## 🛠️ Tech Stack
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+**Frontend:**
+* React.js
+* Tailwind CSS v3
+* Axios (for API requests)
+* React Router DOM (for navigation)
+* React Icons
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+**Backend:**
+* Node.js
+* Express.js
+* Razorpay Node SDK
+* CORS
+* dotenv (for environment variables)
 
-### `npm test`
+## 📁 Project Structure
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Ensure your project files are organized exactly like this for both servers to run smoothly without port collisions:
 
-### `npm run build`
+```text
+book-my-show-clone/
+├── node_modules/
+├── public/
+├── src/                  # ALL React frontend code goes here
+│   ├── components/
+│   ├── pages/
+│   ├── App.js
+│   └── index.js
+├── .env                  # Store your secret API keys here
+├── package.json
+├── server.js             # The Node.js backend server (MUST be outside src)
+└── tailwind.config.js
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+ ## 🚀 Installation & Setup
+ 
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
